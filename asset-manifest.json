@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/React-Context_learn/static/css/main.d0efc964.chunk.css",
+    "main.js": "/React-Context_learn/static/js/main.fc46e664.chunk.js",
+    "main.js.map": "/React-Context_learn/static/js/main.fc46e664.chunk.js.map",
+    "runtime-main.js": "/React-Context_learn/static/js/runtime-main.463aceae.js",
+    "runtime-main.js.map": "/React-Context_learn/static/js/runtime-main.463aceae.js.map",
+    "static/js/2.a24abee4.chunk.js": "/React-Context_learn/static/js/2.a24abee4.chunk.js",
+    "static/js/2.a24abee4.chunk.js.map": "/React-Context_learn/static/js/2.a24abee4.chunk.js.map",
+    "index.html": "/React-Context_learn/index.html",
+    "static/css/main.d0efc964.chunk.css.map": "/React-Context_learn/static/css/main.d0efc964.chunk.css.map",
+    "static/js/2.a24abee4.chunk.js.LICENSE.txt": "/React-Context_learn/static/js/2.a24abee4.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.463aceae.js",
+    "static/js/2.a24abee4.chunk.js",
+    "static/css/main.d0efc964.chunk.css",
+    "static/js/main.fc46e664.chunk.js"
+  ]
+}
